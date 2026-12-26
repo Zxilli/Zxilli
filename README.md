@@ -57,7 +57,7 @@
 <details> 
   <summary> $\color{#fbd442}{\textsf{ My Love ! }}$ </summary>
     <a href="https://github.com/Sylvan-Flores">@Sylvan-Flores</a>
-<br>  $\color{#eb7c14}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ivewaitedfor3years, .}}$
+<br>  $\color{#eb7c14}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀<3lovertogether, .}}$
 </details>
 
 <br>
