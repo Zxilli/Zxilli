@@ -1,68 +1,72 @@
 <div align="center">
 
+<img src="https://64.media.tumblr.com/c3621d02255eb2bb636a28e39468338f/427642b41f72b8bb-f8/s1280x1920/d74fd6bf143512888bbc30eda317000ab4ca2383.gifv" style="width: 100%; height: 100%;">
+<img src="https://files.catbox.moe/6un2ie.gif" style="width: 150%; height: 150%;">
 
-<img src="https://files.catbox.moe/u7x05b.gif" style="width: 150%; height: 150%;">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Griffy&size=30&pause=1000&color=F7D32C&background=FFFFFF00&width=435&lines=But+im+already+different+from+you;i+have+no+place+to+turn+to;so+im+simply+afraid+of+losing)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mystery+Quest&size=27&letterSpacing=+0.2rem&pause=1000&color=80F7E6&background=071F18E6&center=true&width=500&lines=Because+a+singer+could+never+turn+her+back%2C;+on+her+audience+!!;+or....+herself+)](https://git.io/typing-svg)
+<div align="center">
 
-<table>
+  <table>
   <tr>
-<img src="https://files.catbox.moe/ktaqyo.png" align="left" style="width: 50%; height: 50%;">
+<img src="https://files.catbox.moe/s4nxaw.png" align="left" style="width: 50%; height: 50%;">
   </tr>
 </table>
 
+
+  ![](https://views.igorkowalczyk.dev/api/badge/zachzaceace?color=fbd442&label=ＢｒｉｇｈｔＳｔａｒｓs!!.❛ᴗ❛.&labelColor=fbd442&style=classic)
+
+
+ </td>
+
+
+  
+ $\color{#eb7c14}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ᐟ This time for sure ! I will.. ᐟ}}$<br>  ֹ۪   ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  <br>   ⠀ ⠀ ⠀ ⠀ 
+      $\color{#f1db88 }{\textsf{ ♡ }}$<br>
+     ⠀ ⠀ ⠀ ⠀    ⠀ ⠀ ⠀ ⠀   ⠀ ⠀ ⠀ ⠀ ֹ۪ <br>
+        $\color{#e5be26}{\textsf{ 𝐦𝐚𝐤𝐞 𝐞𝐯𝐞𝐫𝐲𝐨𝐧𝐞 𝐬𝐦𝐢𝐥𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐡𝐨𝐰.ᐟ⠀ }}$ <br>
+        <details>
+     <summary> $\color{#f9ba10}{\textsf{ About Me !!}}$<br> </summary>
+     <br>
+             $\color{#f9ba10}{\textsf{ ໒ Ｚａｃｈ⠀   /⠀    Ａｃｅ”}}$<br>
+             <br>
+              $\color{#fbcd52}{\textsf{ 　ೃ   theу ⠀  theм  ꒱  18y ᤴ}}$<br>
+              <details>
+              <summary> $\color{#e07c08}{\textsf{ Personality Type !}}$</summary>
+              <br>
+              𓏼˚̣̣̣ 𝄞.˳˳ $\color{#eb7c14}{\textsf{ Isfp }}$  ✦
+ $\color{#f1db88}{\textsf{ EFVL }}$  ✦ 
+ $\color{#eb7c14}{\textsf{ sx/sp487 4w3 }}$ 𓏼˚̣̣̣ <br> ꒱𓈒◟ ͜ ̣̣̥ᣟ݂ ׁׅ֒֯ $\color{#f1db88}{\textsf{ Phleg-Sang }}$  ✦ 
+ $\color{#eb7c14}{\textsf{ r[L]U/E/n }}$ ✦ $\color{#f1db88}{\textsf{ /M/OhW[D]es }}$  ✦ 
+ $\color{#eb7c14}{\textsf{ Fi>Ne>Si>Te }}$ ݄  ֺ♡ ꒱꒱ <br>
+  $\color{#f1db88}{\textsf{ 68 - Openness }}$ ✦  $\color{#eb7c14}{\textsf{ 30 - Conscientiousness
+ }}$  ✦ $\color{#f1db88}{\textsf{ 25 - Extraversion }}$ ✦ $\color{#eb7c14}{\textsf{ 35 - Agreeableness
+ }}$ ✦ $\color{#f1db88}{\textsf{ 95 - Neuroticism }}$ <br>
+ 𓏼˚̣̣̣ 𝄞.˳˳.⋅ $\color{#eb7c14}{\textsf{ SEI }}$ ✦ $\color{#f1db88}{\textsf{ Neutral Evil }}$ ✦  $\color{#eb7c14}{\textsf{ Disorganized Attachment }}$ ✦ $\color{#f1db88}{\textsf{ IF(S)  }}$ ✦  $\color{#eb7c14}{\textsf{ dr/E/ame[R] }}$ <br>  $\color{#f1db88}{\textsf{ HD-IG(AG) }}$✦  $\color{#eb7c14}{\textsf{ <3  }}$
+               <br>
+</details>
+
+</details>
+<img src="https://files.catbox.moe/wixo4q.png" align="center" style="width: 10%; height: 10%;"> <img src="https://files.catbox.moe/gqrc1x.png" align="center" style="width: 10%; height: 10%;"> <img src="https://files.catbox.moe/lbyrl5.png" align="center" style="width: 10%; height: 10%;">
+      </td>
 <br>
-<br>
-    <tr>
-      <td>
-        <br> 
-        
+
 <div align="center">
 
-  ![](https://views.igorkowalczyk.dev/api/badge/zachzaceace?color=8febbb&label=Ｄｅａｒｅｓｔ　Ｄｏｖｅｓ.❛ᴗ❛.&labelColor=8febbb&style=classic)
-  <br>
-  <br>
-      $\color{#039175}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ᐟ the self that others protected ᐟ}}$<br>
-      $\color{#B7E6DD}{\textsf{ ♡ }}$<br>
-        $\color{#67CBB7}{\textsf{𝒕𝒉𝒂𝒕 𝒘𝒂𝒏𝒕𝒆𝒅 𝒕𝒐 𝒑𝒓𝒐𝒕𝒆𝒄𝒕 𝒐𝒕𝒉𝒆𝒓 .ᐟ⠀ ⠀ ⠀ ⠀ ⠀ }}$ <br>
-        <details>
-     <summary> $\color{#2f8e6f}{\textsf{ About Me !!}}$<br> </summary>
-     <br>
-             $\color{#82d6bb}{\textsf{ ໒ Ｚａｃｈ⠀  ♡ ⠀    Ａｃｅ”}}$<br>
-             <br>
-              $\color{#2f8e6f}{\textsf{ 　ೃ   theу ⠀  theм  ꒱  18y ᤴ}}$<br>
-              <br>
-              <details>
-              <summary> $\color{#2f8e6f}{\textsf{ Personality Type !}}$</summary>
-              <br>
-              𓏼˚̣̣̣ 𝄞.˳˳ $\color{#aee3cf}{\textsf{ Isfp }}$  ✦
- $\color{#226149}{\textsf{ EFVL }}$  ✦ 
- $\color{#aee3cf}{\textsf{ sx/sp487 4w3 }}$ 𓏼˚̣̣̣ <br> ꒱𓈒◟ ͜ ̣̣̥ᣟ݂ ׁׅ֒֯ $\color{#226149}{\textsf{ Phleg-Sang }}$  ✦ 
- $\color{#aee3cf}{\textsf{ r[L]U/E/n }}$ ✦ $\color{#226149}{\textsf{ /M/OhW[D]es }}$  ✦ 
- $\color{#aee3cf}{\textsf{ Fi>Ne>Si>Te }}$ ݄  ֺ♡ ꒱꒱ <br>
-  $\color{#226149}{\textsf{ 68 - Openness }}$ ✦  $\color{#aee3cf}{\textsf{ 30 - Conscientiousness
- }}$  ✦ $\color{#226149}{\textsf{ 25 - Extraversion }}$ ✦ $\color{#aee3cf}{\textsf{ 35 - Agreeableness
- }}$ ✦ $\color{#226149}{\textsf{ 95 - Neuroticism }}$ <br>
- 𓏼˚̣̣̣ 𝄞.˳˳.⋅ $\color{#aee3cf}{\textsf{ SEI }}$ ✦ $\color{#226149}{\textsf{ Neutral Evil }}$ ✦  $\color{#aee3cf}{\textsf{ Disorganized Attachment }}$ ✦ $\color{#226149}{\textsf{ IF(S)  }}$ ✦  $\color{#aee3cf}{\textsf{ dr/E/ame[R] }}$ <br>  $\color{#226149}{\textsf{ HD-IG(AG) }}$✦  $\color{#aee3cf}{\textsf{ <3  }}$
-               <br>
-  
 
+<details> 
+  <summary> $\color{#fbd442}{\textsf{ My Love ! }}$ </summary>
+    <a href="https://github.com/Sylvan-Flores">@Sylvan-Flores</a>
+<br>  $\color{#eb7c14}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀3yearsofyearning .}}$
+</details>
+
+<br>
+<br>
+
+ $\color{#fbd442}{\textsf{ ˖ ݁♬⋆.𝄞 }}$ <a href="https://zcil.atabook.org/">Atabook!!(.-ᴗ-.)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://pronouns.cc/@.zcil">Pronounscc(‾◡◝)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://en.pronouns.page/@.zcil">PronounsPage（＞_＜)</a>$\color{#fbd442}{\textsf{ ་༘࿐𝄞𝄢℘ }}$
+  <details>
+     <summary> $\color{#fbd442}{\textsf{ Friends !!}}$<br> </summary>
+   <a href="https://github.com/ace0fcups">@ace0fcups</a> $\color{#f1db88 }{\textsf{ ♡ }}$ <a href="https://github.com/Redvelvetcakee">@Redvelvetcakee</a>
    </details>
-   </details>
-  <img src="https://files.catbox.moe/batced.webp" align="center" style="width: 10%; height: 10%;"> <img src="https://files.catbox.moe/w3ozh5.webp" align="center" style="width: 10%; height: 10%;"> <img src="https://files.catbox.moe/rjq1ag.webp" align="center" style="width: 10%; height: 10%;">
-      </td>
-    </tr>
-
-
-
-  
-<a href="https://zcil.atabook.org/">Atabook!!(.-ᴗ-.)</a> ♡ <a href="https://pronouns.cc/@.zcil">Pronounscc(‾◡◝)</a> ♡ <a href="https://en.pronouns.page/@.zcil">PronounsPage（＞_＜)</a> 
-
-  <img src="https://files.catbox.moe/rguv64.gif" style="width: 100%; height: auto;">
-
-   <details>
-     <summary> $\color{#039175}{\textsf{ Friends !!}}$<br> </summary>
-      <a href="https://github.com/Sylvan-Flores">@Sylvan-Flores</a>  <img src="https://files.catbox.moe/6lm9px.webp" align="center" style="width: 5%; height: 5%;">  <a href="https://github.com/ace0fcups">@ace0fcups</a> <img src="https://files.catbox.moe/ukndrz.webp" align="center" style="width: 5%; height: 5%;">  <a href="https://github.com/Redvelvetcakee">@Redvelvetcakee</a>
-   </details>
-  
-  <img src="https://64.media.tumblr.com/eb4907217ca921ba2fc4ce5b00b49e1e/2f3bd6cd9d8d1e57-87/s2048x3072/2cb01411ac9b007a70a88b47985201ec2362bfdc.gifv" style="width: 70%; height: auto;">
+   
+<img src="https://files.catbox.moe/myt8lp.png" style="width: 100%; height: 100%;">
