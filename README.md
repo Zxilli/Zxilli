@@ -54,12 +54,6 @@
 <div align="center">
 
 
-<details> 
-  <summary> $\color{#fbd442}{\textsf{ My Love ! }}$ </summary>
-    <a href="https://github.com/Sylvan-Flores">@Sylvan-Flores</a>
-<br>  $\color{#eb7c14}{\textsf{ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀<3lovertogether, .}}$
-</details>
-
 <br>
 <br>
 <br>
@@ -67,7 +61,7 @@
  $\color{#fbd442}{\textsf{ ˖ ݁♬⋆.𝄞 }}$ <a href="https://zcil.atabook.org/">Atabook!!(.-ᴗ-.)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://pronouns.cc/@.zcil">Pronounscc(‾◡◝)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://en.pronouns.page/@.zcil">PronounsPage（＞_＜)</a>$\color{#fbd442}{\textsf{ ་༘࿐𝄞𝄢℘ }}$
   <details>
      <summary> $\color{#fbd442}{\textsf{ Friends !!}}$<br> </summary>
-   <a href="https://github.com/ace0fcups">@ace0fcups</a> $\color{#f1db88 }{\textsf{ ♡ }}$ <a href="https://github.com/Redvelvetcakee">@Redvelvetcakee</a>
+   <a href="https://github.com/ace0fcups">@ace0fcups</a> $\color{#f1db88 }{\textsf{ ♡ }}$ <a href="https://github.com/Redvelvetcakee">@Redvelvetcakee</a> $\color{#f1db88 }{\textsf{ ♡ }}$ <a href="https://github.com/Sylvan-Flores">@Sylvan-Flores</a>
    </details>
    
 <img src="https://files.catbox.moe/myt8lp.png" style="width: 100%; height: 100%;">
