@@ -57,7 +57,7 @@
 <br>
 <br>
 <br>
-
+<br>
  $\color{#fbd442}{\textsf{ ˖ ݁♬⋆.𝄞 }}$ <a href="https://zcil.atabook.org/">Atabook!!(.-ᴗ-.)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://pronouns.cc/@.zcil">Pronounscc(‾◡◝)</a> $\color{#fde89a}{\textsf{♡}}$ <a href="https://en.pronouns.page/@.zcil">PronounsPage（＞_＜)</a>$\color{#fbd442}{\textsf{ ་༘࿐𝄞𝄢℘ }}$
   <details>
      <summary> $\color{#fbd442}{\textsf{ Friends !!}}$<br> </summary>
